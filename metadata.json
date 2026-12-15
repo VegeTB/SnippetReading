@@ -1,0 +1,6 @@
+{
+  "name": "SnippetRead",
+  "description": "考研英语一微精读：真题风格英文短篇微训练，内置逐句逻辑拆解、原文证据高亮、干扰项排雷与核心词块收藏。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
